@@ -218,4 +218,4 @@ After all fixes are applied:
 
 ## License
 
-AGPL-3.0 - See main [LICENSE](../LICENSE) for details.
+GPL-3.0 - See main [LICENSE](../LICENSE) for details.

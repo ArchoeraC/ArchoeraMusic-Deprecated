@@ -279,7 +279,7 @@ vcpkg install ffmpeg:x64-windows-static
 ArchoeraMusic/
 ├── build.sh                          # ✏️ 更新：新增 FFmpeg 支持
 ├── package.json                      # ✏️ 更新：新增构建命令
-├── LICENSE                           # ➕ 新增：AGPL-3.0 许可证
+├── LICENSE                           # ➕ 新增：GPL-3.0 许可证
 ├── .cargo/config.toml               # ✏️ 修复：移除错误的 core_cpp
 │
 ├── core_cpp/
@@ -342,6 +342,6 @@ rm -rf nodejs_api/node_modules
 
 ## 📄 许可证
 
-本项目采用 **AGPL-3.0** 许可证。详见 [`LICENSE`](LICENSE) 文件。
+本项目采用 **GPL-3.0** 许可证。详见 [`LICENSE`](LICENSE) 文件。
 
 **最后更新**: 2026 年 6 月 11 日

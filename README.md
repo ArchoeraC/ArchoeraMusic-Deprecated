@@ -141,7 +141,7 @@ npm run build
 
 ## 许可证
 
-项目以 **AGPL-3.0** 发布，正文见 [LICENSE](LICENSE)。
+项目以 **GPL-3.0** 发布，正文见 [LICENSE](LICENSE)。
 
 第三方内容：
 

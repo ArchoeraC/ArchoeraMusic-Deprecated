@@ -22,7 +22,7 @@
     "http"
   ],
   "author": "Archoera Team",
-  "license": "AGPL-3.0",
+  "license": "GPL-3.0",
   "engines": {
     "node": ">=18.0.0"
   },

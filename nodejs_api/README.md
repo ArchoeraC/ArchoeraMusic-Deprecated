@@ -136,4 +136,4 @@ final response = await dio.get(
 
 ## License
 
-AGPL-3.0
+GPL-3.0
