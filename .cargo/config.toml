@@ -1,0 +1,24 @@
+# Workspace configuration for Archoera Music Player
+# Note: core_cpp is a C++ project (CMake), not a Rust crate
+
+[workspace]
+members = [
+    "rust_downloader"
+]
+
+[workspace.dependencies]
+tokio = { version = "1.35", features = ["full"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+log = "0.4"
+thiserror = "1.0"
+
+# Build profiles
+[profile.dev]
+opt-level = 0
+debug = true
+
+[profile.release]
+opt-level = 3
+lto = true
+strip = true

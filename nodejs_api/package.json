@@ -1,0 +1,48 @@
+{
+  "name": "@archoera/api-service",
+  "version": "1.1.0",
+  "description": "HTTP-based music API service for Archoera Music Player",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "bundle": "node bundle.mjs",
+    "start": "node dist/index.js",
+    "lint": "eslint src --ext .ts",
+    "test": "vitest"
+  },
+  "keywords": [
+    "music",
+    "api",
+    "netease",
+    "kugou",
+    "kuwo",
+    "http"
+  ],
+  "author": "Archoera Team",
+  "license": "AGPL-3.0",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "axios": "^1.9.0",
+    "cors": "^2.8.5",
+    "crypto-js": "^4.2.0",
+    "express": "^5.1.0",
+    "helmet": "^8.1.0",
+    "node-cache": "^5.1.2",
+    "pino": "^9.6.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/crypto-js": "^4.2.2",
+    "@types/express": "^5.0.2",
+    "@types/node": "^22.15.0",
+    "esbuild": "^0.25.4",
+    "tsx": "^4.19.0",
+    "typescript": "^5.8.0",
+    "vitest": "^3.1.0"
+  }
+}

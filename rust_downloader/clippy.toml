@@ -1,0 +1,10 @@
+# Clippy configuration
+too-many-arguments-threshold = 10
+cognitive-complexity-threshold = 25
+
+# Allow certain clippy lints
+[clippy]
+allow = [
+    "module-name-repetitions",
+    "must-use-candidate",
+]

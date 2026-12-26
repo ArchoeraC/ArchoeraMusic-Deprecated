@@ -1,0 +1,70 @@
+# Flutter
+flutter_frontend/.dart_tool/
+flutter_frontend/.flutter-plugins
+flutter_frontend/.flutter-plugins-dependencies
+flutter_frontend/.packages
+flutter_frontend/.pub-cache/
+flutter_frontend/.pub/
+flutter_frontend/build/
+
+# C++
+core_cpp/build/
+core_cpp/Makefile
+core_cpp/CMakeCache.txt
+core_cpp/*.cmake
+core_cpp/*.dll
+core_cpp/*.exe
+core_cpp/*.so
+core_cpp/*.dylib
+core_cpp/compile_commands.json
+
+# Rust
+rust_downloader/target/
+rust_downloader/**/*.rlib
+rust_downloader/**/*.pdb
+
+# Node.js
+nodejs_api/node_modules/
+nodejs_api/dist/
+nodejs_api/bundle/
+nodejs_api/nodejs_api/
+nodejs_api/.env
+nodejs_api/pnpm-lock.yaml
+nodejs_api/yarn.lock
+
+# FFmpeg (download/build separately, not committed)
+ffmpeg/
+ffmpeg-win/
+ffmpeg-mac/
+ffmpeg-linux/
+FFmpeg/ffbuild/
+FFmpeg/*.tar.xz
+ffmpeg.zip
+
+# Release
+release/
+buildx/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+log.txt
+
+# Test
+coverage/
+test-results/
+
+# Recovery artifacts
+flutter_frontend/analysis.txt
